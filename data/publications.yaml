@@ -20,6 +20,12 @@
   date: "2027-01"
   category: international
 
+- author: [髙橋優太, 岡本龍季, 金子直史]
+  title: 位置推定と動作生成を分離した足音ベース人物 3D メッシュ推定
+  venue: ビジョン技術の実利用ワークショップ (ViEW2026)
+  date: "2026-12"
+  category: domestic
+
 - author: [Toma Kusano, Naoshi Kaneko]
   title: 'Multimodal Fusion for Manga Emotion Recognition Using Manga-Specific Visual Cues'
   venue: 'International Workshop on Frontiers of Computer Vision (IW-FCV 2026) (non-peer-reviewed, non-archival)'
